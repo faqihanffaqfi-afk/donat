@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuis Parabola · Fungsi Kuadrat Kelas X</title>
+<style>
+:root{--bg:#0B1230;--card:#141E4A;--ink:#EAF0FF;--mut:#9FB0E0;--am:#FBBF24;--cy:#22D3EE;--pk:#F472B6;--gr:#34D399}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:"Segoe UI",system-ui,sans-serif;background:radial-gradient(800px 500px at 15% -10%,#3a3fc466,transparent),var(--bg);color:var(--ink);line-height:1.6}
+.w{max-width:720px;margin:0 auto;padding:18px 16px 40px}.c{background:var(--card);border:1px solid #ffffff1c;border-radius:18px;padding:20px;margin:14px 0}
+h1{text-align:center;font-size:clamp(28px,7vw,44px);margin:18px 0 4px}h1 b{color:var(--am)}h2{color:var(--am);margin:0 0 8px}.sub{text-align:center;color:var(--mut);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px}.m{background:#1b2a6b;color:var(--ink);padding:14px;text-align:left;border:1px solid #ffffff22}.m:hover{border-color:var(--am)}.m small{display:block;color:var(--mut)}
+.go{background:var(--am);color:#241a00;font-weight:700;padding:10px 18px}.o{display:block;width:100%;text-align:left;background:#0a1030;color:var(--ink);padding:12px 14px;margin:8px 0;border:2px solid #ffffff22}
+.o:hover:not(:disabled){border-color:var(--cy)}.o.ok{border-color:var(--gr);background:#0b3a2c}.o.no{border-color:var(--pk);background:#3b1230}.o:disabled{cursor:default;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut)}.pb{height:8px;background:#ffffff1c;border-radius:9px;overflow:hidden;margin:8px 0 14px}.pb i{display:block;height:100%;background:linear-gradient(90deg,var(--am),var(--cy));width:0;transition:width .3s}
+.tag{background:var(--cy);color:#022;border-radius:99px;padding:1px 10px;font-weight:700;font-size:12px}.q{font-size:1.1em;margin:6px 0 10px}
+.fb{margin:10px 0;padding:10px 12px;border-radius:10px;background:#0a1030}.fb.ok{border-left:4px solid var(--gr)}.fb.no{border-left:4px solid var(--pk)}
+.row{display:grid;grid-template-columns:90px 1fr 46px;gap:8px;align-items:center;margin:6px 0;font-size:14px}.bar{height:12px;background:#ffffff1c;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--cy)}
+.big{font-size:56px;font-weight:800;color:var(--am);text-align:center;line-height:1.1}textarea{width:100%;background:#0a1030;color:var(--ink);border:1px solid #ffffff33;border-radius:10px;padding:8px;font:inherit;margin:4px 0 10px}
+.mood button{font-size:28px;background:#0a1030;padding:6px 10px;margin-right:6px;border:2px solid transparent}.mood button.on{border-color:var(--am)}
+.hide{display:none}@media print{body{background:#fff;color:#000}.c{background:#fff;border:1px solid #999}button{display:none}h2,.big{color:#000}}
+.idb{display:flex;align-items:center;gap:12px;background:#ffffff10;border:1px solid #ffffff22;border-radius:14px;padding:8px 14px;margin:10px auto;max-width:880px;font-size:12.5px;line-height:1.45;color:var(--mut)}.idb img{height:54px;width:auto}.idb b{color:var(--ink)}.idb a{margin-left:auto;color:var(--am);text-decoration:none;font-weight:700;white-space:nowrap}@media print{.idb{background:#fff;border:1px solid #999;color:#000}.idb b{color:#000}}</style><style>@media screen{html{background:#FFF8D2}body{background:transparent!important;padding-bottom:28vh}
+}
+#latar{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(#FFFBE0,#FAEFA8)}
+.bukit{position:absolute;bottom:0;left:0;width:100%;height:46vh}
+.burung{position:absolute;top:9vh;width:170px;left:-180px;animation:terbang 22s linear infinite;fill:#1b1b1b}
+.b2{top:55vh;width:120px;animation-duration:31s;animation-delay:-14s}
+.w{animation:kepak .7s ease-in-out infinite alternate}
+@keyframes kepak{from{transform:scaleY(1)}to{transform:scaleY(-.5)}}
+@keyframes terbang{to{transform:translate(calc(100vw + 360px),-6vh)}}
+#suara{position:fixed;right:12px;bottom:12px;z-index:99;width:50px;height:50px;border-radius:50%;border:2px solid #fff;background:#FBBF24;font-size:24px;padding:0;margin:0;cursor:pointer}
+@media print{#latar,#suara{display:none}}</style><script>try{if(!localStorage.getItem('nama'))location.replace('index.html')}catch(e){}</script><style>@media screen{:root{--bg:#FFF8D2;--card:#FFFBE3e6;--ink:#23361F;--mut:#4A5D3F;--am:#8A4B00;--cy:#0F6B5C;--pk:#B4235A;--gr:#2F7A2F}
+body{color:var(--ink)}
+.sec,.c,.idb,.pop{background:#FFFBE3e6!important;border:2px solid #C9B45A!important;color:var(--ink)}
+.box,details,.st,.fb,.try,.o,.m,.mood button,textarea,.sc,.chip{background:#FDF2BCcc!important;color:var(--ink)!important}
+.o.ok{background:#CDEBB5!important}.o.no{background:#F8CBD5!important}
+nav{background:#FFF8D2ee!important;border-color:#C9B45A!important}
+.f,.fm{color:var(--ink)!important}canvas{background:#FFFDF0!important;border-color:#C9B45A!important}
+td,th,.try input{border:1px solid #C9B45A!important}th,.pb,.bar{background:#EADF9F!important}
+.go,button.btn,.ch{color:#fff!important}.go,button.btn{background:#8A4B00}
+svg.par path{animation:none!important;stroke-dashoffset:0!important}
+a{color:#0F6B5C}.pop{width:min(680px,92vw);max-height:84vh;overflow:auto;border-radius:18px;padding:14px}
+.pop .sec{border:0!important;margin:0;padding:4px;background:none!important}.pop::backdrop{background:#0007}}</style><style>body *:not(#latar):not(#latar *){animation:none!important;transition:none!important}
+body *:not(#latar *):hover{transform:none!important}
+html,body{overflow-x:clip;max-width:100%}nav{position:static!important}
+.hias,.hias svg{position:absolute;inset:0;width:100%;height:100%}.idb{display:none!important}
+.beranda{display:inline-block;margin:10px;padding:8px 14px;border-radius:99px;background:#FFFBE3;border:2px solid #C9B45A;text-decoration:none;font-weight:700}</style><style>.kembali{position:fixed;left:12px;bottom:12px;z-index:99;width:50px;height:50px;border-radius:50%;border:2px solid #fff;background:#FBBF24;color:#241a00;font-size:24px;padding:0;cursor:pointer}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;max-width:880px;margin:16px auto;padding:0 14px}
+.menu a{background:#FFFBE3ee;border:2px solid #C9B45A;border-radius:18px;padding:16px 8px;text-align:center;text-decoration:none;font-weight:700;color:#23361F!important}
+.menu b{display:block;font-size:38px}</style><style>:root{--ink:#14210F;--mut:#2E3B22;--am:#6E3900;--cy:#08473C;--gr:#1F5C1F;--pk:#8E1746}
+.info{background:#FFFDF0!important;color:#14210F!important;border:2px solid #C9B45A!important;border-radius:12px;padding:10px 12px}
+.info *,.sec p,.sec li,.sec td,.sec th,.c p,.c li,.sub,.pop label,.pop b{color:#14210F!important}
+h1,h1 b,h2{color:#6E3900!important}h3,summary{color:#08473C!important}a[style]{color:#08473C!important}
+.menu{gap:16px;padding:8px 14px 20px}
+.menu a{border:3px solid #fff;border-radius:26px;box-shadow:0 10px 18px #0003;animation:apung 3s ease-in-out infinite!important}
+.menu a b{width:64px;height:64px;line-height:64px;margin:0 auto 8px;border-radius:50%;background:#fff;box-shadow:inset 0 -4px 8px #0002}
+.menu a:nth-child(4n+1){background:linear-gradient(160deg,#FFE08A,#FFC24A)}.menu a:nth-child(4n+2){background:linear-gradient(160deg,#D6F5B0,#A8DC6E)}
+.menu a:nth-child(4n+3){background:linear-gradient(160deg,#FFD3C2,#FFA58A)}.menu a:nth-child(4n){background:linear-gradient(160deg,#C8F2E6,#86D9C3)}
+.menu a:nth-child(even){animation-delay:-1.5s!important}
+@keyframes apung{50%{translate:0 -9px}}</style><style>.info div,select,textarea,input:not([type=range]){background:#FFFDF0!important;color:#14210F!important;border:2px solid #C9B45A!important}</style><style>.tag{color:#fff!important}</style></head><body><div id="latar" aria-hidden="true"><div class="hias"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMin slice"><g transform="translate(30 60) scale(1)" fill="#fff"><circle r="14"/><circle cx="18" cy="-8" r="18"/><circle cx="40" r="14"/><rect y="-2" width="40" height="16"/></g><g transform="translate(290 40) scale(0.8)" fill="#fff"><circle r="14"/><circle cx="18" cy="-8" r="18"/><circle cx="40" r="14"/><rect y="-2" width="40" height="16"/></g><g transform="translate(170 150) scale(0.6)" fill="#fff"><circle r="14"/><circle cx="18" cy="-8" r="18"/><circle cx="40" r="14"/><rect y="-2" width="40" height="16"/></g><g transform="translate(345 120)"><ellipse rx="22" ry="27" fill="#E8735A"/><ellipse rx="9" ry="27" fill="#FFD23F"/><path d="M-12 23L-5 40M12 23L5 40" stroke="#6b4a2b"/><rect x="-7" y="40" width="14" height="10" rx="2" fill="#8a5a2e"/></g><g font-family="Cambria,serif" fill="#8A4B00" opacity=".35" font-size="15"><text x="22" y="130">y = x²</text><text x="255" y="210">ax² + bx + c</text><text x="60" y="230">√D</text></g></svg></div><div class="burung">
+<svg viewBox="-20 -40 170 90"><g transform="translate(0 0) scale(1)"><path class="w" style="animation-delay:-0s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(30 -18) scale(0.8)"><path class="w" style="animation-delay:-0.2s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(55 8) scale(0.9)"><path class="w" style="animation-delay:-0.5s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(85 -8) scale(0.7)"><path class="w" style="animation-delay:-0.3s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(20 28) scale(0.75)"><path class="w" style="animation-delay:-0.4s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(110 22) scale(0.8)"><path class="w" style="animation-delay:-0.1s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g></svg></div><div class="burung b2"><svg viewBox="-20 -40 170 90"><g transform="translate(0 0) scale(1)"><path class="w" style="animation-delay:-0s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(30 -18) scale(0.8)"><path class="w" style="animation-delay:-0.2s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(55 8) scale(0.9)"><path class="w" style="animation-delay:-0.5s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(85 -8) scale(0.7)"><path class="w" style="animation-delay:-0.3s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(20 28) scale(0.75)"><path class="w" style="animation-delay:-0.4s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g><g transform="translate(110 22) scale(0.8)"><path class="w" style="animation-delay:-0.1s" d="M-12-5Q-5-4 0 2Q5-4 12-5Q5 1 0 4Q-5 1-12-5Z"/></g></svg></div>
+<svg class="bukit" viewBox="0 0 400 260" preserveAspectRatio="xMidYMax slice"><circle cx="205" cy="150" r="48" fill="#FFC94A"/>
+<path d="M0 150l90-28 110 22 120-30 80 6v60H0z" fill="#fff"/><path d="M-20 230Q50 120 90 170T210 230z" fill="#2F7A4B"/>
+<path d="M30 235L120 105q14-14 28 0l80 130z" fill="#4C9A4E"/><path d="M180 235L285 100q13-13 27 0l105 135z" fill="#8DBB45"/>
+<path d="M0 220q100-28 200 5t200-10v45H0z" fill="#B5CF48"/><path d="M110 215q-30 12 10 24t-5 21" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M8 250l9-36 9 36z" fill="#14594a"/><path d="M22 250l9-36 9 36z" fill="#14594a"/><path d="M36 250l9-36 9 36z" fill="#14594a"/><path d="M58 250l9-36 9 36z" fill="#14594a"/><path d="M318 250l9-36 9 36z" fill="#14594a"/><path d="M352 250l9-36 9 36z" fill="#14594a"/><path d="M368 250l9-36 9 36z" fill="#14594a"/><path d="M384 250l9-36 9 36z" fill="#14594a"/><g><g transform="translate(20 244)" fill="#fff"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(48 252)" fill="#F06292"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(80 240)" fill="#E8735A"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(150 250)" fill="#fff"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(196 244)" fill="#F06292"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(240 253)" fill="#E8735A"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(285 242)" fill="#fff"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(330 250)" fill="#F06292"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g><g transform="translate(375 240)" fill="#E8735A"><circle cx="-4" r="3.5"/><circle cx="4" r="3.5"/><circle cy="-4" r="3.5"/><circle cy="4" r="3.5"/><circle r="2.5" fill="#FFD23F"/></g></g></svg></div><div class="w"><a class="beranda" href="index.html">⌂ Beranda</a>
+<div id="menu"><h1>KUIS <b>PARABOLA</b></h1><p class="sub">Fungsi Kuadrat · Kelas X · Fase E</p>
+<div class="c"><h2>Formatif per bab</h2><p style="margin:0 0 10px;color:var(--mut)">Umpan balik langsung setiap soal. Cocok untuk latihan setelah belajar.</p>
+<div class="grid"><button class="m" onclick="start(1)">Bab 1 · Konsep dan arah<small>4 soal · C2 sampai C4</small></button><button class="m" onclick="start(2)">Bab 2 · Karakteristik<small>4 soal · C3 sampai C4</small></button><button class="m" onclick="start(3)">Bab 3 · Tiga bentuk<small>4 soal · C3 sampai C4</small></button><button class="m" onclick="start(4)">Bab 4 · Pemodelan<small>4 soal · C3 sampai C5</small></button></div></div>
+<div class="c"><h2>Sumatif</h2><p style="margin:0 0 10px;color:var(--mut)">16 soal acak dari semua bab. Hasil akhir menampilkan rincian per bab dan level kognitif.</p><button class="go" onclick="start(0)">Mulai kuis sumatif ▶</button></div>
+<p class="sub">Belum belajar? Buka dulu <b>Bahan Ajar</b>, lalu coba <b>Game</b> untuk latihan yang seru.</p></div>
+<div id="qz" class="hide"><div class="c"><div class="top"><span id="ttl"></span><span id="sc"></span></div><div class="pb"><i id="pg"></i></div>
+<span class="tag" id="lv"></span><div class="q" id="q"></div><div id="op"></div><div id="fb"></div><button class="go hide" id="nx" onclick="next()">Lanjut ▶</button></div></div>
+<div id="rs" class="hide"><div class="c"><h2>Hasil Kuis</h2><div class="big" id="pc"></div><p style="text-align:center;font-size:20px" id="pr"></p><div id="br"></div><p id="sa" style="margin-top:14px"></p>
+<button class="go" onclick="show('rf')">Isi refleksi ▶</button> <button class="m" onclick="show('menu')">Menu</button></div></div>
+<div id="rf" class="hide"><div class="c"><h2>Refleksi Siswa</h2><p style="color:var(--mut)">Jawab jujur, ini untuk membantumu belajar lebih baik.</p>
+<b>Perasaanku setelah belajar fungsi kuadrat:</b><div class="mood" style="margin:6px 0 12px"><button onclick="mood(this)">😀</button><button onclick="mood(this)">🙂</button><button onclick="mood(this)">😐</button><button onclick="mood(this)">😕</button></div>
+<b>Hal baru yang kupahami</b><textarea rows="2"></textarea><b>Bagian yang masih sulit bagiku</b><textarea rows="2"></textarea><b>Cara belajar yang paling membantuku</b><textarea rows="2"></textarea><b>Rencanaku untuk memperbaiki hasil belajar</b><textarea rows="2"></textarea>
+<button class="go" onclick="print()">🖨 Cetak / simpan PDF</button> <button class="m" onclick="show('menu')">Kembali ke menu</button></div></div>
+</div>
+<script>
+// [bab, level, soal, [benar, salah1, salah2, salah3], pembahasan]
+const Q=[
+[1,'C2','Manakah yang merupakan fungsi kuadrat?',['f(x) = 2x² − x + 5','f(x) = 3x + 2','f(x) = x³ − 4','f(x) = 1/x²'],'Fungsi kuadrat berpangkat tertinggi 2 dengan a ≠ 0.'],
+[1,'C3','Grafik f(x) = −2x² + 3x − 1 terbuka ke ...',['bawah, karena a &lt; 0','atas, karena a &lt; 0','atas, karena c &lt; 0','bawah, karena b &gt; 0'],'Arah parabola hanya ditentukan tanda a. Di sini a = −2.'],
+[1,'C4','Parabola A: f(x) = x² dan B: g(x) = 3x². Pernyataan yang benar adalah ...',['B lebih sempit daripada A','B lebih lebar daripada A','A dan B sama lebar','B terbuka ke bawah'],'|a| yang lebih besar membuat parabola lebih sempit. |3| &gt; |1|.'],
+[1,'C4','Titik potong grafik f(x) = x² − 4x + 7 dengan sumbu y adalah ...',['(0, 7)','(0, −4)','(7, 0)','(0, 1)'],'Substitusi x = 0, maka f(0) = c = 7.'],
+[2,'C3','Titik puncak f(x) = x² − 6x + 5 adalah ...',['(3, −4)','(−3, −4)','(3, 4)','(6, 5)'],'x = 6/2 = 3, lalu f(3) = 9 − 18 + 5 = −4.'],
+[2,'C3','Sumbu simetri f(x) = 2x² + 8x − 3 adalah ...',['x = −2','x = 2','x = −4','x = 4'],'x = −b/2a = −8/4 = −2.'],
+[2,'C4','Grafik f(x) = x² − 2x + 5 terhadap sumbu x ...',['tidak memotong sumbu x dan berada di atasnya','memotong di dua titik','menyinggung sumbu x','memotong di satu titik'],'D = 4 − 20 = −16 &lt; 0 dan a &gt; 0, sehingga seluruh grafik di atas sumbu x.'],
+[2,'C3','Titik potong sumbu x dari f(x) = x² − 5x + 6 adalah ...',['(2, 0) dan (3, 0)','(−2, 0) dan (−3, 0)','(1, 0) dan (6, 0)','(5, 0) dan (6, 0)'],'x² − 5x + 6 = (x − 2)(x − 3) = 0.'],
+[3,'C3','Bentuk titik puncak dari f(x) = x² − 4x + 1 adalah ...',['(x − 2)² − 3','(x + 2)² − 3','(x − 2)² + 5','(x − 4)² + 1'],'x² − 4x + 1 = (x − 2)² − 4 + 1 = (x − 2)² − 3.'],
+[3,'C4','Fungsi kuadrat dengan akar 1 dan 5 yang melalui (0, 10) adalah ...',['f(x) = 2(x − 1)(x − 5)','f(x) = (x − 1)(x − 5)','f(x) = 10(x − 1)(x − 5)','f(x) = −2(x − 1)(x − 5)'],'f(0) = a(−1)(−5) = 5a = 10, jadi a = 2.'],
+[3,'C4','Fungsi kuadrat berpuncak (2, −3) yang melalui (0, 1) adalah ...',['f(x) = (x − 2)² − 3','f(x) = 2(x − 2)² − 3','f(x) = (x + 2)² − 3','f(x) = −(x − 2)² − 3'],'f(0) = 4a − 3 = 1, jadi a = 1.'],
+[3,'C4','Bentuk yang paling langsung menunjukkan titik potong sumbu x adalah bentuk ...',['akar: a(x − x₁)(x − x₂)','umum: ax² + bx + c','titik puncak: a(x − p)² + q','semua bentuk sama saja'],'Pada bentuk akar, x₁ dan x₂ adalah nilai x ketika f(x) = 0.'],
+[4,'C3','Tinggi bola h(t) = −5t² + 20t (meter, t dalam detik). Tinggi maksimum bola adalah ...',['20 m','40 m','10 m','15 m'],'t = 20/10 = 2 detik, lalu h(2) = −20 + 40 = 20 m.'],
+[4,'C3','Sebuah bola dilempar dengan tinggi h(t) = −5t² + 20t meter (t dalam detik). Bola kembali ke tanah setelah ...',['4 detik','2 detik','5 detik','20 detik'],'−5t² + 20t = 0 → t(−5t + 20) = 0, jadi t = 0 atau t = 4.'],
+[4,'C4','Keuntungan L(x) = −2x² + 40x − 150 (ribu rupiah). Keuntungan maksimum terjadi pada ...',['x = 10 dengan untung Rp50 ribu','x = 20 dengan untung Rp50 ribu','x = 10 dengan untung Rp150 ribu','x = 40 dengan untung Rp0'],'x = −40/(−4) = 10, lalu L(10) = −200 + 400 − 150 = 50.'],
+[4,'C5','Andi berkata: "Bola h(t) = −5t² + 20t + 5 tingginya maksimum 20 m, sama seperti bola dengan h(t) = −5t² + 20t." Evaluasi pernyataan Andi.',['Salah. Maksimumnya 25 m karena konstanta 5 menaikkan grafik 5 satuan','Benar. Konstanta tidak memengaruhi tinggi maksimum','Salah. Tinggi maksimumnya 15 m','Benar. Waktu mencapai puncak sama, maka tingginya sama'],'Waktu puncak memang tetap 2 detik, tetapi h(2) = −20 + 40 + 5 = 25 m.']
+];
+const $=i=>document.getElementById(i),NM=['Sumatif','Bab 1','Bab 2','Bab 3','Bab 4'];
+let L,i,S,R,M,lock;
+const sh=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[a[k],a[j]]=[a[j],a[k]]}return a};
+function show(id){['menu','qz','rs','rf'].forEach(x=>$(x).classList.toggle('hide',x!=id));scrollTo(0,0)}
+function start(m){M=m;L=sh(Q.filter(q=>!m||q[0]==m));i=0;S=0;R=[];show('qz');draw()}
+function draw(){const q=L[i];lock=0;$('ttl').textContent=NM[M]+' · Soal '+(i+1)+'/'+L.length;$('sc').textContent='Skor '+S;$('pg').style.width=i/L.length*100+'%';
+$('lv').textContent=q[1]+' · '+NM[q[0]];$('q').innerHTML=q[2];$('fb').innerHTML='';$('nx').classList.add('hide');
+$('op').innerHTML=sh(q[3].map((t,k)=>[t,k==0])).map(([t,c])=>`<button class="o" data-c="${c?1:0}">${t}</button>`).join('');
+document.querySelectorAll('.o').forEach(b=>b.onclick=()=>pick(b))}
+function pick(b){if(lock)return;lock=1;const q=L[i],ok=b.dataset.c=='1';document.querySelectorAll('.o').forEach(x=>{x.disabled=true;if(x.dataset.c=='1')x.classList.add('ok')});if(!ok)b.classList.add('no');
+if(ok)S++;R.push({b:q[0],l:q[1],ok});$('sc').textContent='Skor '+S;
+$('fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?'✅ Tepat!':'❌ Belum tepat.'}</b> ${q[4]}</div>`;$('nx').textContent=i+1<L.length?'Lanjut ▶':'Lihat hasil ▶';$('nx').classList.remove('hide')}
+function next(){i++;i<L.length?draw():fin()}
+function bars(k,names){return names.map(n=>{const a=R.filter(r=>r[k]==n[0]),t=a.length;if(!t)return'';const c=a.filter(r=>r.ok).length;return`<div class="row"><span>${n[1]}</span><div class="bar"><i style="width:${c/t*100}%"></i></div><b>${c}/${t}</b></div>`}).join('')}
+function fin(){const p=Math.round(S/L.length*100);show('rs');$('pc').textContent=p;kirimNilai('Kuis',p+' ('+NM[M]+')');
+$('pr').textContent=p>=85?'🏆 Penjelajah Ahli':p>=70?'⭐ Petualang Handal':p>=50?'💪 Terus Berlatih':'🌱 Ayo ulangi dan pelajari lagi';
+$('br').innerHTML='<b>Per bab</b>'+bars('b',[[1,'Bab 1'],[2,'Bab 2'],[3,'Bab 3'],[4,'Bab 4']])+'<br><b>Per level kognitif</b>'+bars('l',['C2','C3','C4','C5'].map(x=>[x,x]));
+const w=[1,2,3,4].map(b=>{const a=R.filter(r=>r.b==b);return a.length?[b,a.filter(r=>r.ok).length/a.length]:null}).filter(Boolean).sort((x,y)=>x[1]-y[1])[0];
+$('sa').innerHTML=w&&w[1]<1?`💡 Saran: ulangi <b>Bab ${w[0]}</b> di bahan ajar, lalu coba kuis formatifnya lagi.`:'🎉 Semua bab sudah kamu kuasai. Lanjutkan ke tantangan di game!'}
+function mood(b){document.querySelectorAll('.mood button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}
+</script><button id="suara" type="button" aria-label="Musik hidup/mati">🔊</button><script>
+(()=>{const b=document.getElementById('suara');let on=true,ac,t,n=0;
+try{on=localStorage.getItem('musik')!=='mati'}catch(e){}
+const notes=[262,330,392,440,392,330,294,392,220,262,330,392,330,294,262,196];
+function nada(f,d,v){const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime;o.type='sine';o.frequency.value=f;
+g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(v,s+.08);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d)}
+function main(){clearInterval(t);if(!on||document.hidden)return;ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();
+t=setInterval(()=>{nada(notes[n%16],1.4,.07);if(n%4==0)nada(notes[n%16]/2,2.6,.05);n++},600)}
+const ikon=()=>b.textContent=on?'🔊':'🔇';ikon();
+b.onclick=()=>{on=!on;ikon();try{localStorage.setItem('musik',on?'hidup':'mati')}catch(e){}main()};
+addEventListener('click',e=>{if(!ac&&e.target!==b)main()});
+document.addEventListener('visibilitychange',()=>{if(ac)main()})})();
+function kirimNilai(jenis,nilai){let nama='';try{nama=localStorage.getItem('nama')||''}catch(e){}
+if(!nama)return;const d=new URLSearchParams({'entry.758388975':nama,'entry.945823482':'Kelas 10','entry.1976143902':jenis,'entry.500256464':nilai});
+fetch('https://docs.google.com/forms/d/e/1FAIpQLSc8tiwe1mzlpUDa7GB9OnPADSuiBQxFguLHpIc11h1stqeAtw/formResponse',{method:'POST',mode:'no-cors',body:d,keepalive:true})}
+</script><footer style="text-align:center;margin:20px auto 80px;padding:12px 16px;max-width:520px;background:#FFFBE3;border:2px solid #C9B45A;border-radius:18px;color:#14210F;font-weight:700">⭐ Salah itu bagian dari belajar. Coba lagi, kamu pasti bisa!</footer><button type="button" class="kembali" aria-label="Kembali" onclick="history.length>1?history.back():location.href='index.html'">⬅</button></body></html>
