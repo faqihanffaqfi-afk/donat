@@ -122,7 +122,9 @@ t.append(tb);i.textContent=m.size+' siswa.'}
 catch(x){i.textContent='Gagal memuat. Cek internet atau akses Apps Script.'}};
 </script></body></html>
 <script>
-addEventListener('pageshow',()=>{
-  if(location.hash==='#identitas') document.getElementById('splash').style.display='none';
-});
+if(location.hash==='#identitas'){
+  const s=document.createElement('style');
+  s.textContent='#splash{display:none!important}';
+  document.head.appendChild(s);
+}
 </script>
