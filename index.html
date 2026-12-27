@@ -121,3 +121,8 @@ const tb=document.createElement('table');
 t.append(tb);i.textContent=m.size+' siswa.'}
 catch(x){i.textContent='Gagal memuat. Cek internet atau akses Apps Script.'}};
 </script></body></html>
+<script>
+addEventListener('pageshow',()=>{
+  if(location.hash==='#identitas') document.getElementById('splash').style.display='none';
+});
+</script>
