@@ -192,4 +192,12 @@ fetch('https://docs.google.com/forms/d/e/1FAIpQLSc8tiwe1mzlpUDa7GB9OnPADSuiBQxFg
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const d=document.getElementById(a.getAttribute('href').slice(1));
 if(!d||d.tagName!=='DIALOG')return;e.preventDefault();d.showModal();d.scrollTop=0;dispatchEvent(new Event('resize'));d.querySelectorAll('input[type=range]').forEach(x=>x.dispatchEvent(new Event('input',{bubbles:true})))});
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('iframe').forEach(v=>v.src=v.src)));
-</script></body></html>
+</script><section style="max-width:800px;margin:30px auto;padding:20px;background:#fff;border-radius:15px;text-align:center;">
+  <h2>🎬 Video Pembelajaran</h2>
+  <p>Silakan tonton video berikut untuk memahami materi.</p>
+
+  <video controls preload="metadata" style="width:100%;max-width:700px;border-radius:12px;">
+    <source src="./video.mp4" type="video/mp4">
+    Browser Anda tidak mendukung pemutaran video.
+  </video>
+</section></body></html>
