@@ -188,7 +188,9 @@ document.addEventListener('visibilitychange',()=>{if(ac)main()})})();
 function kirimNilai(jenis,nilai){let nama='';try{nama=localStorage.getItem('nama')||''}catch(e){}
 if(!nama)return;const d=new URLSearchParams({'entry.758388975':nama,'entry.945823482':'Kelas 10','entry.1976143902':jenis,'entry.500256464':nilai});
 fetch('https://docs.google.com/forms/d/e/1FAIpQLSc8tiwe1mzlpUDa7GB9OnPADSuiBQxFguLHpIc11h1stqeAtw/formResponse',{method:'POST',mode:'no-cors',body:d,keepalive:true})}
-</script><button type="button" class="kembali" aria-label="Kembali" onclick="history.length>1?history.back():location.href='index.html'">⬅</button><script>
+</script><button type="button" class="kembali"
+aria-label="Kembali"
+onclick="location.href='index.html#mulai'">⬅</button>><script>
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const d=document.getElementById(a.getAttribute('href').slice(1));
 if(!d||d.tagName!=='DIALOG')return;e.preventDefault();d.showModal();d.scrollTop=0;dispatchEvent(new Event('resize'));d.querySelectorAll('input[type=range]').forEach(x=>x.dispatchEvent(new Event('input',{bubbles:true})))});
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('iframe').forEach(v=>v.src=v.src)));
